@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" role="img" aria-labelledby="title desc">
+  <title id="title">Anish Mall · Full-stack developer</title>
+  <desc id="desc">A request travels from a browser to an API and its database, then back to the browser.</desc>
+  <style>
+    text { font-family: "Segoe UI", Helvetica, Arial, sans-serif }
+    #name { font-size: 64px; font-weight: 650; letter-spacing: -2px }
+    #role { font: 24px "SFMono-Regular", Consolas, "Liberation Mono", monospace }
+    @media (max-width: 560px) {
+      #name { font-size: 72px }
+      #role { font-size: 30px }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .packet { animation: request 5.5s linear infinite }
+    }
+    @keyframes request {
+      0%, 8% { stroke-dashoffset: 10 }
+      44%, 54% { stroke-dashoffset: -102 }
+      90%, 100% { stroke-dashoffset: 10 }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0L64 32M0 32L64 0" stroke="#27394d" stroke-width=".8"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".34" stop-color="#0d1624"/>
+      <stop offset=".76" stop-color="#0d1624" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#20425b"/>
+      <stop offset="1" stop-color="#102135"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#173249"/>
+      <stop offset=".4" stop-color="#24506a"/>
+      <stop offset="1" stop-color="#102136"/>
+    </linearGradient>
+    <path id="route" d="M530 158L710 68L890 158" pathLength="100"/>
+    <g id="server" stroke="#83b2d9" stroke-width="1.7">
+      <path d="M-57 0V16L0 45L57 16V0" fill="#152a40"/>
+      <path d="M0 45V29L-57 0V16Z" fill="#23445f"/>
+      <path d="M-57 0L0-29L57 0L0 29Z" fill="url(#panel)"/>
+      <path d="M-46 14l16 8" stroke="#65e4cf" stroke-width="3"/>
+      <path d="M30 21l13-6" stroke="#5383a6"/>
+    </g>
+  </defs>
+  <rect width="1000" height="224" rx="14" fill="#0d1624"/>
+  <rect width="1000" height="224" rx="14" fill="url(#grid)"/>
+  <rect width="1000" height="224" rx="14" fill="url(#fade)"/>
+  <text id="name" x="50" y="115" fill="#f0f6fc">Anish Mall</text>
+  <text id="role" x="53" y="161" fill="#69e1cd">Full-stack developer</text>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M425 210.5L530 158M890 158L986 206M710 68L574 0M710 68L846 0" stroke="#34506b" stroke-width="1.6" stroke-dasharray="3 7"/>
+    <use href="#route" stroke="#457995" stroke-width="3"/>
+    <use href="#route" class="packet" stroke="#63e6ce" stroke-width="5" stroke-dasharray="7 120" stroke-dashoffset="-15"/>
+    <!-- Browser -->
+    <g transform="translate(530 158)" stroke="#83b2d9" stroke-width="2">
+      <path d="M-67 0L0-34L67 0L0 34Z" fill="#152a40"/>
+      <path d="M-46-20L-39-24L46 18L39 22Z" fill="#264860"/>
+      <g transform="translate(-43 -21) skewY(26.565)">
+        <rect y="-78" width="86" height="78" rx="6" fill="url(#panel)"/>
+        <path d="M1-61H85"/>
+        <path d="M10-69h.2M17-69h.2M24-69h.2" stroke="#69e1cd" stroke-width="3"/>
+        <path d="M30-41L19-31L30-21M55-41L66-31L55-21M47-46L38-16" stroke="#69e1cd" stroke-width="3.5"/>
+      </g>
+    </g>
+    <!-- API -->
+    <g transform="translate(710 46)">
+      <use href="#server" y="40"/>
+      <use href="#server" y="20"/>
+      <use href="#server"/>
+      <path d="M-17 0L0-9L17 0L0 9Z" fill="#69e1cd"/>
+    </g>
+    <!-- Database -->
+    <g transform="translate(890 158)" stroke="#83b2d9" stroke-width="2">
+      <path d="M-67 0L0-34L67 0L0 34Z" fill="#152a40"/>
+      <path d="M-42-70V-3C-42 21 42 21 42-3V-70Z" fill="url(#metal)"/>
+      <ellipse cy="-70" rx="42" ry="17" fill="#244860"/>
+      <path d="M-42-48C-42-24 42-24 42-48M-42-26C-42-2 42-2 42-26"/>
+      <path d="M-26-47L-20-45M-26-25L-20-23M-26-3L-20-1" stroke="#69e1cd" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
