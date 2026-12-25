@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title">
-  <title id="title">anish-9387 · 809 contributions by week · 21 Dec 2025 – 24 Dec 2026</title>
+  <title id="title">anish-9387 · 809 contributions by week · 21 Dec 2025 – 25 Dec 2026</title>
   <style>
     text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; font-size: 17px; stroke: none; fill: #a6bbd0 }
     #total { font-size: 25px; font-weight: 600; fill: #f0f6fc }
@@ -18,7 +18,7 @@
   </defs>
   <rect width="1000" height="270" rx="14" fill="#0d1624"/>
   <text id="total" x="30" y="47">809 contributions</text>
-  <text id="period" x="962" y="46" text-anchor="end">21 Dec 2025 – 24 Dec 2026</text>
+  <text id="period" x="962" y="46" text-anchor="end">21 Dec 2025 – 25 Dec 2026</text>
   <g stroke="#293b50">
     <path d="M60 216H962"/><text x="46" y="221" text-anchor="end">0</text>
     <path d="M60 184H962"/><text x="46" y="189" text-anchor="end">15</text>
